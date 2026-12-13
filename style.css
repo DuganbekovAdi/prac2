@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #203047;
+    margin: 0;
+    padding: 30px 15px;
+}
+.card {
+    max-width: 440px;
+    margin: 40px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px #2030471a;
+}
+h1 {
+    margin-top: 0;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input, select, button {
+    padding: 12px;
+    font: inherit;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+}
+button {
+    background: #245bd6;
+    color: white;
+    cursor: pointer;
+    border: none;
+    margin-top: 8px;
+}
+#receipt {
+    margin-top: 18px;
+    padding: 12px;
+    background: #e8f6ed;
+    border-radius: 7px;
+}
+#receipt.error {
+    background: #fce8e8;
+    color: #a82020;
+}

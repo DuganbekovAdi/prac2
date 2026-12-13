@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Покупка билетов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Покупка билетов</h1>
+        <p>Выберите билет и оформите заказ.</p>
+        <form id="ticket-form" novalidate>
+            <label for="name">Имя зрителя:</label>
+            <input id="name" type="text" placeholder="Введите имя">
+
+            <label for="type">Тип билета:</label>
+            <select id="type">
+                <option value="standard">Стандарт — 1500 тг.</option>
+                <option value="vip">VIP — 3000 тг.</option>
+            </select>
+
+            <label for="quantity">Количество билетов:</label>
+            <input id="quantity" type="number" value="1">
+
+            <button type="submit">Купить билеты</button>
+        </form>
+        <div id="receipt" role="status" hidden></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
